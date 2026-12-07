@@ -1,0 +1,18 @@
+export const ROUTES = {
+  login: '/login',
+  notAuthorized: '/not-authorized',
+  dashboard: '/',
+  users: '/users',
+  userDetail: (id: string) => `/users/${id}`,
+  groups: '/groups',
+  groupDetail: (id: string) => `/groups/${id}`,
+  matches: '/matches',
+  matchDetail: (id: string) => `/matches/${id}`,
+  matchRequests: '/match-requests',
+  matchRequestDetail: (id: string) => `/match-requests/${id}`,
+  notifications: '/notifications',
+  seasons: '/seasons',
+  achievements: '/achievements',
+  auditLog: '/audit-log',
+  settings: '/settings',
+} as const
